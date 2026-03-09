@@ -1,0 +1,11 @@
+*.py[cod]
+__pycache__/
+*.so
+.env
+.venv
+env/
+venv/
+ENV/
+db.sqlite3
+staticfiles/
+.vercel
